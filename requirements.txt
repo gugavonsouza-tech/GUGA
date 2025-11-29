@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+httpx
+python-dotenv
+firebase-admin
+pydantic
+python-multipart
